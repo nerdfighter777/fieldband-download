@@ -2,7 +2,7 @@
 
 A retro wrist-computer app for real life: quests, a map, steps, heart rate and sleep, and your Spotify playlists.
 
-**[Download Fieldband.apk](https://github.com/nerdfighter777/fieldband-download/releases/latest/download/Fieldband.apk)** (Android 8 or newer)
+**[Download Fieldband.apk](https://github.com/nerdfighter777/fieldband-download/raw/main/Fieldband.apk)** (Android 8 or newer)
 
 ## Install
 
